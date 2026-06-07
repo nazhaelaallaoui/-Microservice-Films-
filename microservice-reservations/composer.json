@@ -1,0 +1,19 @@
+{
+    "name": "kival/microservice-reservations",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Kival\\MicroserviceReservations\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Hajar Bouydar",
+            "email": "hajarbouydar@gmail.com"
+        }
+    ],
+    "require": {
+        "slim/slim": "^4.15",
+        "slim/psr7": "^1.8"
+    }
+}
